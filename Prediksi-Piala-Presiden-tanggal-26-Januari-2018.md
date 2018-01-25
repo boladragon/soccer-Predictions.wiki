@@ -1,0 +1,5 @@
+Jadwal dan Prediksi Piala Presiden tanggal 26 Januari 2018 akan bertarung di lapangan hijau hari ini dua pertandingan antara Persib vs PSM Makasar dan PSMS Medan vs Sriwijaya fc, kedua pertarungan dipastikan akan berlangsung sengit pasalnya masing-masing tim sama-sama haus akan kemenangan.
+
+[Prediksi Persib vs PSM](http://japred.org/prediksi-persib-vs-psm-pp-26-januari-2018/) uraian lengkap berupa head to head, lima pertadingan terakhir dan pratinjau pertandingan selangpaknya bisa anda simak dengan melakukan klik pada tautan yang terdapat pada kalimat awal paragrap ini. disana dapat anda jumpai ramalan hasil skor akhir pertandingan Persib vs PSM.
+
+[Prediksi PSMS vs Sriwijaya](http://japred.org/prediksi-skor-psms-vs-sriwijaya-pp-26-januari-2018/) tak beda dengan uraian yang ada para paragrap dua untuk mengakses ramalan dan melihat statistik lengkap anda juga harus mengikuti tautan yang ada di awal paragraf ketiga ini. untuk mengikuti jadwal bola dan prediksi skor setiap harinya anda bisa langsung masuk pada situs penyedia Prediksi bola terlengkap yang selalu diupdate setiap hari yaitu: BolaJawa.net
