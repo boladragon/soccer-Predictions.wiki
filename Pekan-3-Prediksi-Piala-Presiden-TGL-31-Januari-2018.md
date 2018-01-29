@@ -1,0 +1,5 @@
+**Pekan 3 Prediksi Piala Presiden TGL 31 Januari 2018**, Dua pertandingan seru akan dipertontonkan dilayar tv anda hari ini, laga panas antara Arema vs Bhayangkara dan PSIS Semarang vs Persela, kedua pertarungan dipastikan akan berlangsung sengit pasalnya masing-masing tim sama-sama haus akan kemenangan.
+
+[Prediksi Arema vs Bhayangkara](http://japred.org/prediksi-skor-arema-vs-bhayangkara-30-januari-2018/) uraian lengkap berupa head to head, lima pertadingan terakhir dan pratinjau pertandingan selangpaknya bisa anda simak dengan melakukan klik pada tautan yang terdapat pada kalimat awal paragrap ini. disana dapat anda jumpai ramalan hasil skor akhir pertandingan Persib vs PSM.
+
+**[Prediksi PSIS Semarang vs Persela](http://japred.org/prediksi-skor-psis-semarang-vs-persela-jam-main-30-jan-2018/)** tak beda dengan uraian yang ada para paragrap dua untuk mengakses ramalan dan melihat statistik lengkap anda juga harus mengikuti tautan yang ada di awal paragraf ketiga ini. untuk mengikuti jadwal bola dan prediksi skor setiap harinya anda bisa langsung masuk pada situs penyedia Prediksi bola terlengkap yang selalu diupdate setiap hari yaitu: BolaJawa.net
