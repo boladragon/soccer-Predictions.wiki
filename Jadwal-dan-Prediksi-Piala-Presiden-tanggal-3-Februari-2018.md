@@ -1,0 +1,5 @@
+**Jadwal dan Prediksi Piala Presiden tanggal 3 Februari 2018** akan bertarung di lapangan hijau hari ini dua pertandingan antara Bali United vs Madura United dan Persebaya vs PSMS Medan, kedua pertarungan dipastikan akan berlangsung sengit pasalnya masing-masing tim sama-sama haus akan kemenangan.
+
+[Prediksi Bali United vs Madura ](http://japred.org/prediksi-line-up-bali-united-vs-madura-3-februari-2018/) uraian lengkap berupa head to head, lima pertadingan terakhir dan pratinjau pertandingan selangpaknya bisa anda simak dengan melakukan klik pada tautan yang terdapat pada kalimat awal paragrap ini. disana dapat anda jumpai ramalan hasil skor akhir pertandingan Bali UNITED VS MADURA.
+
+[Prediksi Persebaya vs PSMS](http://japred.org/prediksi-skor-persebaya-vs-psms-3-februari-2018-line-up/) tak beda dengan uraian yang ada para paragrap dua untuk mengakses ramalan dan melihat statistik lengkap anda juga harus mengikuti tautan yang ada di awal paragraf ketiga ini. untuk mengikuti jadwal bola dan prediksi skor setiap harinya anda bisa langsung masuk pada situs penyedia Prediksi bola terlengkap yang selalu diupdate setiap hari yaitu: BolaJawa.net
